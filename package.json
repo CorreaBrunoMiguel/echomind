@@ -1,0 +1,22 @@
+{
+  "name": "echomind",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "doc": "doc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CorreaBrunoMiguel/echomind.git"
+  },
+  "keywords": [],
+  "author": "devCorrea",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CorreaBrunoMiguel/echomind/issues"
+  },
+  "homepage": "https://github.com/CorreaBrunoMiguel/echomind#readme",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

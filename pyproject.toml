@@ -1,0 +1,13 @@
+[project]
+name = "echomind"
+version = "1.0.0"
+description = "Aplicação simbólica e cognitiva construída sob o Protocolo Orion."
+authors = [{ name = "Bruno — Projeto Orion" }]
+license = "MIT"
+
+[tool.black]
+line-length = 88
+target-version = ['py310']
+
+[tool.isort]
+profile = "black"
